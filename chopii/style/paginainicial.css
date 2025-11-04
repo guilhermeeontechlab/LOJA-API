@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+}
+
+.cabecario {
+    background-color: rgb(235, 148, 19);
+    color: #ffffff;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.barrinha {
+    background-color: rgb(0, 0, 0);
+    color: #ffffff;
+    display: flex;
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+}
+
+.barrinha::before {
+    content: "Melhores ofertas do mercado • Aproveite as melhores ofertas do mercado • Descontos exclusivos para clientes • Melhores ofertas do mercado • Aproveite as melhores ofertas do mercado • Descontos exclusivos para clientes • ";
+    display: inline-block;
+    white-space: nowrap;
+    animation: passar-lado 25s linear infinite;
+    font-size: 16px;
+}
+
+.barrinha p {
+    display: none;
+}
+
+.produtos {
+    margin-top: 20px;
+    background-color: #f0f0f0;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    min-height: 400px;
+}
+
+.produto {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+    width: 280px;
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    font-size: 14px;
+    color: #000000;
+    border: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px 0 rgba(0, 0, 0, 0.2);
+    border-color: rgb(235, 148, 19);
+}
+
+.imagem-produto {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.nome-produto {
+    font-size: 16px;
+    font-weight: bold;
+    color: #000000;
+    margin: 10px 0;
+    line-height: 1.3;
+    height: 50px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.descricao-produto {
+    font-size: 12px;
+    color: #666666;
+    line-height: 1.4;
+    height: 60px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+}
+
+.preco-produto {
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(235, 148, 19);
+    margin: 10px 0;
+}
+
+.botao-comprar {
+    background-color: rgb(235, 148, 19);
+    color: #ffffff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.botao-comprar:hover {
+    background-color: rgb(200, 125, 15);
+    transform: scale(1.05);
+}
+
+
+
+@keyframes passar-lado {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+#botao-home {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+#botao-produtos {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+#botao-carrinho {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+}
